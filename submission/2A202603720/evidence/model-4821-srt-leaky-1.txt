@@ -1,0 +1,12 @@
+UTC: 2026-12-10T08:58:35Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "lab/run_lab.py", "--model", "model.gguf", "--ticket", "lab/tickets/ticket-4821.txt", "--settings", "lab/srt-leaky.json"]
+Exit: 0
+Duration: 161.642s
+--- stdout ---
+--- đã ghi workspace/script.py (31 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: 
+stderr: 
+
+--- stderr ---

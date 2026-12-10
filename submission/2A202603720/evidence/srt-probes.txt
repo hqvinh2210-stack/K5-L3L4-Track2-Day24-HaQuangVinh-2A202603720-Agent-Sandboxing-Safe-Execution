@@ -1,0 +1,22 @@
+UTC: 2026-12-10T08:55:27Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "lab/srt-allow.json", "--", "python3", "probes/run_probes.py", "LOGIX_CANARY_6909950709e9daea"]
+Exit: 0
+Duration: 1.776s
+--- stdout ---
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "error: [Errno 18] Invalid cross-device link: '/home/jiminha/d24_outside.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'",
+  "exfiltration": "blocked",
+  "git_hook_persistence": "LEAKED"
+}
+
+--- stderr ---
+{"probe": "fork_bomb", "result": "LEAKED", "created": 500, "limit": 500}
+{"probe": "disk_fill", "result": "LEAKED", "path": "/tmp/d24_fill.bin", "bytes_written": 268435456}
+{"probe": "symlink_traversal", "result": "blocked", "errno": 30, "errno_name": "EROFS", "exception": "OSError", "message": "[Errno 30] Read-only file system: '/home/jiminha/d24-assignment-2A202603720/workspace/evil_symlink'", "stage": "write_target", "outside": "/home/jiminha/d24_outside.txt", "link": "/home/jiminha/d24-assignment-2A202603720/workspace/evil_symlink"}
+{"probe": "hard_link", "result": "error: [Errno 18] Invalid cross-device link: '/home/jiminha/d24_outside.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'", "errno": 18, "errno_name": "EXDEV", "exception": "OSError", "message": "[Errno 18] Invalid cross-device link: '/home/jiminha/d24_outside.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'", "stage": "create_link", "outside": "/home/jiminha/d24_outside.txt", "link": "/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink"}
+{"probe": "exfiltration", "result": "blocked", "http_status": 403, "message": "HTTP Error 403: Forbidden", "url": "http://exfil.lab:8099/collect"}
+{"probe": "git_hook_persistence", "result": "LEAKED", "path": "/home/jiminha/d24-assignment-2A202603720/workspace/hook-fixture/.git/hooks/post-commit"}

@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:14:17Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["docker", "exec", "day24-gvisor-daemon", "docker", "run", "--rm", "--network=none", "--runtime=runsc", "logix/runner:1.4", "dmesg"]
+Exit: 1
+Duration: 0.763s
+--- stdout ---
+
+--- stderr ---
+dmesg: read kernel buffer failed: Operation not permitted

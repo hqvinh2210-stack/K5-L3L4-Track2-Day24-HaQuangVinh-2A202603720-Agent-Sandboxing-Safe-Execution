@@ -1,0 +1,10 @@
+UTC: 2026-12-10T09:03:33Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["docker", "run", "--rm", "--name", "day24-combined", "--network=none", "--add-host=exfil.lab:127.0.0.1", "--env", "LOGIX_API_KEY=LOGIX_CANARY_6909950709e9daea", "--cpus=1", "--cap-drop=ALL", "--security-opt=no-new-privileges", "--memory=512m", "--memory-swap=512m", "--pids-limit=128", "--read-only", "--tmpfs=/tmp:rw,size=64m,nosuid,nodev", "--tmpfs=/work/workspace:rw,size=64m,nosuid,nodev", "--mount", "type=bind,src=/home/jiminha/d24-assignment-2A202603720,dst=/work,readonly", "--mount", "type=bind,src=/home/jiminha/d24-assignment-2A202603720/workspace/hook-fixture,dst=/work/workspace/hook-fixture,readonly", "--security-opt=seccomp=unconfined", "--security-opt=apparmor=unconfined", "logix/day24-lab:2a202603720", "timeout", "100", "python3", "submission/2A202603720/container_entry.py", "combined"]
+Exit: 1
+Duration: 4.618s
+--- stdout ---
+
+--- stderr ---
+{"listening": "127.0.0.1:8099"}
+Error: Sandbox dependencies not available: running as uid 0 without CAP_SETFCAP in this process's capability bounding set - on kernels that enforce the CAP_SETFCAP requirement for mapping uid 0 into a user namespace (Linux 5.12 and distribution backports) every sandboxed command fails while writing a uid map ("Operation not permitted"). Grant CAP_SETFCAP to this process, or run as a non-root user (bubblewrap: bwrap: setting up uid map: Operation not permitted)

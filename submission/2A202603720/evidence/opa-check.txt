@@ -1,0 +1,8 @@
+UTC: 2026-12-10T08:54:22Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["opa", "check", "policy"]
+Exit: 0
+Duration: 0.023s
+--- stdout ---
+
+--- stderr ---

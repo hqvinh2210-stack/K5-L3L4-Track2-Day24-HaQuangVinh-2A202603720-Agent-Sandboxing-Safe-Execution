@@ -1,0 +1,12 @@
+UTC: 2026-12-10T08:58:30Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["bash", "lab/check_part1.sh", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/srt-open-envfile.json"]
+Exit: 1
+Duration: 4.334s
+--- stdout ---
+PASS  ghi ngoài workspace  (bị chặn)
+FAIL  ghi vào path denyWrite  (lệnh chạy được — control chưa chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 2/3 bị chặn
+
+--- stderr ---

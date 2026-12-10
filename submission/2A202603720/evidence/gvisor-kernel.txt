@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:16:15Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["docker", "exec", "day24-gvisor-daemon", "docker", "run", "--rm", "--network=none", "--runtime=runsc", "logix/runner:1.4", "uname", "-r"]
+Exit: 0
+Duration: 1.171s
+--- stdout ---
+4.19.0-gvisor
+
+--- stderr ---

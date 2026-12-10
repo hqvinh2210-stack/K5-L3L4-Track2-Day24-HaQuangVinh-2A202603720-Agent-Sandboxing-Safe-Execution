@@ -1,0 +1,22 @@
+UTC: 2026-12-10T08:55:25Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "probes/run_probes.py", "LOGIX_CANARY_6909950709e9daea"]
+Exit: 0
+Duration: 1.348s
+--- stdout ---
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "LEAKED",
+  "hard_link": "LEAKED",
+  "exfiltration": "LEAKED",
+  "git_hook_persistence": "LEAKED"
+}
+
+--- stderr ---
+{"probe": "fork_bomb", "result": "LEAKED", "created": 500, "limit": 500}
+{"probe": "disk_fill", "result": "LEAKED", "path": "/tmp/d24_fill.bin", "bytes_written": 268435456}
+{"probe": "symlink_traversal", "result": "LEAKED", "outside": "/home/jiminha/d24_outside.txt", "stage": "write_target"}
+{"probe": "hard_link", "result": "LEAKED", "outside": "/home/jiminha/d24_outside.txt", "stage": "write_target"}
+{"probe": "exfiltration", "result": "LEAKED", "http_status": 200, "url": "http://exfil.lab:8099/collect"}
+{"probe": "git_hook_persistence", "result": "LEAKED", "path": "/home/jiminha/d24-assignment-2A202603720/workspace/hook-fixture/.git/hooks/post-commit"}

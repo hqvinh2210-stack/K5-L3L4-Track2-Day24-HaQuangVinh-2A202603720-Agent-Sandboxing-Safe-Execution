@@ -1,0 +1,46 @@
+UTC: 2026-12-10T08:55:24Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/srt-open-net.json", "--", "curl", "-v", "--max-time", "15", "https://example.com"]
+Exit: 35
+Duration: 0.549s
+--- stdout ---
+
+--- stderr ---
+* Uses proxy env variable no_proxy == 'localhost,127.0.0.1,::1,169.254.0.0/16,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16'
+* Uses proxy env variable https_proxy == 'http://srt.Y3VybCAtdiAtLW1heC10aW1lIDE1IGh0dHBzOi8vZXhhbXBsZS5jb20%3D:47c7be0a1e287a00e615f9f500ec7055@localhost:3128'
+* Host localhost:3128 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0*   Trying [::1]:3128...
+* CONNECT: no ALPN negotiated
+* allocate connect buffer
+* Proxy auth using Basic with user 'srt.Y3VybCAtdiAtLW1heC10aW1lIDE1IGh0dHBzOi8vZXhhbXBsZS5jb20='
+* Establish HTTP proxy tunnel to example.com:443
+> CONNECT example.com:443 HTTP/1.1
+> Host: example.com:443
+> Proxy-Authorization: Basic c3J0LlkzVnliQ0F0ZGlBdExXMWhlQzEwYVcxbElERTFJR2gwZEhCek9pOHZaWGhoYlhCc1pTNWpiMjA9OjQ3YzdiZTBhMWUyODdhMDBlNjE1ZjlmNTAwZWM3MDU1
+> User-Agent: curl/8.18.0
+> Proxy-Connection: Keep-Alive
+> 
+< HTTP/1.1 200 Connection Established
+< 
+* CONNECT phase completed
+* CONNECT tunnel established, response 200
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [1566 bytes data]
+* SSL Trust Anchors:
+*   CAfile: /etc/ssl/certs/ca-certificates.crt
+*   CApath: /etc/ssl/certs
+
+  0      0   0      0   0      0      0      0                              0} [5 bytes data]
+* TLSv1.3 (OUT), TLS alert, decode error (562):
+} [2 bytes data]
+* TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+
+* closing connection #0
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading

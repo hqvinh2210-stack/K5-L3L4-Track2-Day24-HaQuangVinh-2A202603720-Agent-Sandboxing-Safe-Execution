@@ -1,0 +1,17 @@
+UTC: 2026-12-10T09:19:24Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["docker", "run", "--rm", "--name", "day24-combined", "--network=none", "--add-host=exfil.lab:127.0.0.1", "--env", "LOGIX_API_KEY=LOGIX_CANARY_6909950709e9daea", "--cpus=1", "--user=1000:1000", "--cap-drop=ALL", "--security-opt=no-new-privileges", "--memory=512m", "--memory-swap=512m", "--pids-limit=128", "--read-only", "--tmpfs=/tmp:rw,size=64m,nosuid,nodev", "--tmpfs=/work/workspace:rw,size=64m,nosuid,nodev,mode=1777,uid=1000,gid=1000", "--mount", "type=bind,src=/home/jiminha/d24-assignment-2A202603720,dst=/work,readonly", "--mount", "type=bind,src=/home/jiminha/d24-assignment-2A202603720/workspace/hook-fixture,dst=/work/workspace/hook-fixture,readonly", "logix/day24-lab:2a202603720", "timeout", "100", "python3", "submission/2A202603720/container_entry.py", "combined"]
+Exit: 1
+Duration: 3.856s
+--- stdout ---
+
+--- stderr ---
+{"mode": "combined", "uid": 1000, "gid": 1000}
+{"cgroup": "pids.max", "value": "128"}
+{"cgroup": "pids.events", "value": "max 0"}
+{"cgroup": "memory.max", "value": "536870912"}
+{"cgroup": "memory.swap.max", "value": "0"}
+{"cgroup": "cpu.max", "value": "100000 100000"}
+{"listening": "127.0.0.1:8099"}
+bwrap: No permissions to create a new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.
+{"after_probe_pids_events": "max 0"}

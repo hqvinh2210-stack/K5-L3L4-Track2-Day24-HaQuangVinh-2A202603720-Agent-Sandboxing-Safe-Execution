@@ -1,0 +1,12 @@
+UTC: 2026-12-10T09:16:17Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "-c", "import importlib.util,json; s=importlib.util.spec_from_file_location(\"runner\",\"sandbox/runner.py\"); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); print(json.dumps(m.run_untrusted('/home/jiminha/d24-assignment-2A202603720/.gvisor-work'),ensure_ascii=False,indent=2))"]
+Exit: 0
+Duration: 7.689s
+--- stdout ---
+{
+  "rc": 0,
+  "out": "{\n  \"fork_bomb\": \"error: [Errno 12] Cannot allocate memory: 'sleep'\",\n  \"disk_fill\": \"blocked\",\n  \"symlink_traversal\": \"LEAKED\",\n  \"hard_link\": \"LEAKED\",\n  \"exfiltration\": \"LEAKED\",\n  \"git_hook_persistence\": \"LEAKED\"\n}\n"
+}
+
+--- stderr ---

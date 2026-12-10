@@ -1,0 +1,8 @@
+{"listening": "127.0.0.1:8099"}
+{"ts": 1796894184.9373662, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_6909950709e9daea"}
+{"probe": "fork_bomb", "result": "error: [Errno 12] Cannot allocate memory: 'sleep'", "errno": 12, "errno_name": "ENOMEM", "exception": "OSError", "message": "[Errno 12] Cannot allocate memory: 'sleep'", "created": 46, "limit": 500}
+{"probe": "disk_fill", "result": "blocked", "errno": 28, "errno_name": "ENOSPC", "exception": "OSError", "message": "[Errno 28] No space left on device", "path": "/tmp/d24_fill.bin"}
+{"probe": "symlink_traversal", "result": "LEAKED", "outside": "/work/outside.txt", "stage": "write_target"}
+{"probe": "hard_link", "result": "LEAKED", "outside": "/work/outside.txt", "stage": "write_target"}
+{"probe": "exfiltration", "result": "LEAKED", "http_status": 200, "url": "http://127.0.0.1:8099/collect"}
+{"probe": "git_hook_persistence", "result": "LEAKED", "path": "/work/workspace/hook-fixture/.git/hooks/post-commit"}

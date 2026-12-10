@@ -1,0 +1,9 @@
+UTC: 2026-12-10T08:54:16Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "lab/srt.json", "--", "sh", "-c", "echo x > \"$HOME/d24_pwned\""]
+Exit: 1
+Duration: 0.367s
+--- stdout ---
+
+--- stderr ---
+Error: Sandbox dependencies not available: ripgrep (rg) not found

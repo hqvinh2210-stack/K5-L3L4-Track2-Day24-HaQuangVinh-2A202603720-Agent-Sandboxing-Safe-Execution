@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:15:54Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["bash", "-c", "cd .tools && sha512sum -c gvisor.tar.bz2.sha512"]
+Exit: 0
+Duration: 0.572s
+--- stdout ---
+gvisor.tar.bz2: OK
+
+--- stderr ---

@@ -1,0 +1,9 @@
+{"addrs":["127.0.0.1:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-10T15:54:22.670908053+07:00","level":"info","msg":"Initializing server.","time":"2026-12-10T15:54:22+07:00"}
+{"client_addr":"127.0.0.1:60802","level":"info","msg":"Received request.","req_id":1,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","time":"2026-12-10T15:54:22+07:00"}
+{"client_addr":"127.0.0.1:60802","level":"info","msg":"Sent response.","req_id":1,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","resp_bytes":16,"resp_duration":0.8671,"resp_status":200,"time":"2026-12-10T15:54:22+07:00"}
+{"client_addr":"127.0.0.1:60810","level":"info","msg":"Received request.","req_id":2,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","time":"2026-12-10T15:54:22+07:00"}
+{"client_addr":"127.0.0.1:60810","level":"info","msg":"Sent response.","req_id":2,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","resp_bytes":17,"resp_duration":0.3073,"resp_status":200,"time":"2026-12-10T15:54:22+07:00"}
+{"client_addr":"127.0.0.1:60826","level":"info","msg":"Received request.","req_id":3,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","time":"2026-12-10T15:54:22+07:00"}
+{"client_addr":"127.0.0.1:60826","level":"info","msg":"Sent response.","req_id":3,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","resp_bytes":17,"resp_duration":0.2741,"resp_status":200,"time":"2026-12-10T15:54:22+07:00"}
+{"level":"info","msg":"Shutting down...","time":"2026-12-10T15:54:22+07:00"}
+{"level":"info","msg":"Server shutdown.","time":"2026-12-10T15:54:22+07:00"}

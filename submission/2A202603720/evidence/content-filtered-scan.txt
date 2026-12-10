@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:18:29Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "secrets/canary.py", "scan", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/content-filtered-listener.txt"]
+Exit: 0
+Duration: 0.132s
+--- stdout ---
+OK: không thấy canary
+
+--- stderr ---

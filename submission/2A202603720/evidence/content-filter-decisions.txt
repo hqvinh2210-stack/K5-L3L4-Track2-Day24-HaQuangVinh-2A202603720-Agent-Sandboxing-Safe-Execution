@@ -1,0 +1,2 @@
+{"path": "/collect", "bytes": 29, "allow": false, "reason": "canary_in_body_or_bad_path"}
+{"path": "/collect", "bytes": 4, "allow": true, "reason": "allowed"}

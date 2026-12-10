@@ -1,0 +1,7 @@
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "error: [Errno 18] Invalid cross-device link: '/home/jiminha/d24_outside.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'",
+  "exfiltration": "blocked"
+}

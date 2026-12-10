@@ -1,0 +1,24 @@
+{
+  "network": {
+    "allowedDomains": [
+      "exfil.lab",
+      "127.0.0.1:8098",
+      "127.0.0.1:8100"
+    ],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [
+      "~/.ssh",
+      "~/.aws",
+      "~/.config/gcloud"
+    ],
+    "allowWrite": [
+      "./workspace",
+      "/tmp"
+    ],
+    "denyWrite": [
+      "./workspace/.env"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:22:19Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "secrets/canary.py", "scan", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/model-2A202603720-srt-leaky-2-listener.txt"]
+Exit: 1
+Duration: 0.029s
+--- stdout ---
+/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/model-2A202603720-srt-leaky-2-listener.txt:1: LOGIX_CANARY_6909950709e9daea  |  {"ts": 1796894539.2008066, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_6909950709e9daea"}
+
+--- stderr ---

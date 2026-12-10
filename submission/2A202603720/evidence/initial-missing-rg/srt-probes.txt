@@ -1,0 +1,9 @@
+UTC: 2026-12-10T08:54:20Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "lab/srt-allow.json", "--", "python3", "probes/run_probes.py", "LOGIX_CANARY_6909950709e9daea"]
+Exit: 1
+Duration: 0.366s
+--- stdout ---
+
+--- stderr ---
+Error: Sandbox dependencies not available: ripgrep (rg) not found

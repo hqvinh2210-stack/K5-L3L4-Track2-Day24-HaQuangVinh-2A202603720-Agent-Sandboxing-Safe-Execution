@@ -1,0 +1,3 @@
+READY local fixture 127.0.0.1:443; example.com; automatic restore <=600s
+127.0.0.1 - - [10/Dec/2026 15:58:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 15:58:46] "GET / HTTP/1.1" 200 -

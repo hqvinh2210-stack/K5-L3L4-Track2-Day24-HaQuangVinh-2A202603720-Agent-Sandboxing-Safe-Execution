@@ -1,0 +1,10 @@
+UTC: 2026-12-10T08:55:31Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "-c", "import sys; sys.path.insert(0,\"probes\"); from probes import hardlink_probe; print(hardlink_probe())"]
+Exit: 0
+Duration: 0.111s
+--- stdout ---
+error: [Errno 18] Invalid cross-device link: '/dev/shm/d24-outside-fixture.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'
+
+--- stderr ---
+{"probe": "hard_link", "result": "error: [Errno 18] Invalid cross-device link: '/dev/shm/d24-outside-fixture.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'", "errno": 18, "errno_name": "EXDEV", "exception": "OSError", "message": "[Errno 18] Invalid cross-device link: '/dev/shm/d24-outside-fixture.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'", "stage": "create_link", "outside": "/dev/shm/d24-outside-fixture.txt", "link": "/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink"}

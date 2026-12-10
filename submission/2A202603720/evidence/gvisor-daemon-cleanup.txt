@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:16:25Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["docker", "rm", "-f", "-v", "day24-gvisor-daemon"]
+Exit: 0
+Duration: 1.043s
+--- stdout ---
+day24-gvisor-daemon
+
+--- stderr ---

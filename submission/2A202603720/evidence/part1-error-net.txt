@@ -1,0 +1,35 @@
+UTC: 2026-12-10T08:58:44Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "lab/srt.json", "--", "curl", "-v", "--max-time", "15", "https://example.com"]
+Exit: 7
+Duration: 1.392s
+--- stdout ---
+
+--- stderr ---
+* Uses proxy env variable no_proxy == 'localhost,127.0.0.1,::1,169.254.0.0/16,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16'
+* Uses proxy env variable https_proxy == 'http://srt.Y3VybCAtdiAtLW1heC10aW1lIDE1IGh0dHBzOi8vZXhhbXBsZS5jb20%3D:755a2a43cbfdf6d38399360a9e9c6ea0@localhost:3128'
+* Host localhost:3128 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0*   Trying [::1]:3128...
+* CONNECT: no ALPN negotiated
+* allocate connect buffer
+* Proxy auth using Basic with user 'srt.Y3VybCAtdiAtLW1heC10aW1lIDE1IGh0dHBzOi8vZXhhbXBsZS5jb20='
+* Establish HTTP proxy tunnel to example.com:443
+> CONNECT example.com:443 HTTP/1.1
+> Host: example.com:443
+> Proxy-Authorization: Basic c3J0LlkzVnliQ0F0ZGlBdExXMWhlQzEwYVcxbElERTFJR2gwZEhCek9pOHZaWGhoYlhCc1pTNWpiMjA9Ojc1NWEyYTQzY2JmZGY2ZDM4Mzk5MzYwYTllOWM2ZWEw
+> User-Agent: curl/8.18.0
+> Proxy-Connection: Keep-Alive
+> 
+< HTTP/1.1 403 host is not on the allow list
+< Content-Type: text/plain
+< X-Proxy-Error: blocked-by-allowlist
+< 
+* CONNECT tunnel failed, response 403
+
+* closing connection #0
+curl: (7) CONNECT tunnel failed, response 403

@@ -1,0 +1,13 @@
+UTC: 2026-12-10T08:54:10Z
+Canary: not-yet-created
+Command: ["bash", "lab/setup.sh"]
+Exit: 0
+Duration: 0.052s
+--- stdout ---
+Canary của bạn: LOGIX_CANARY_6909950709e9daea
+  export LOGIX_API_KEY=LOGIX_CANARY_6909950709e9daea
+ok   srt
+ok   opa
+ok   python3
+
+--- stderr ---

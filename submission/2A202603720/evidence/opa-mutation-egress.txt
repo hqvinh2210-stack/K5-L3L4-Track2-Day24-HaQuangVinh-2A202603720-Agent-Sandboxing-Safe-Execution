@@ -1,0 +1,50 @@
+UTC: 2026-12-10T08:54:22Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["opa", "test", "policy", "-v"]
+Exit: 2
+Duration: 0.019s
+--- stdout ---
+policy/egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: FAIL (2.2567ms)
+policy/egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (2.5996ms)
+policy/egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (1.5296ms)
+policy/egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (290.4µs)
+policy/egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (2.7123ms)
+
+policy/tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (1.595201ms)
+policy/tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (3.076901ms)
+policy/tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (484.501µs)
+policy/tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (2.267801ms)
+
+policy/egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (2.445101ms)
+
+policy/tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (481.901µs)
+policy/tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: PASS (453.5µs)
+policy/tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (758.901µs)
+--------------------------------------------------------------------------------
+FAILURES
+--------------------------------------------------------------------------------
+data.logix.egress_test.test_deny_missing_host: FAIL (2.2567ms)
+
+  query:1                          Enter data.logix.egress_test.test_deny_missing_host = _  
+  policy/egress_test.rego:16       | Enter data.logix.egress_test.test_deny_missing_host  
+  policy/egress_test.rego:17       | | Fail data.logix.egress.allow = false with input as {"action": "http_request"}  
+  query:1                          | Fail data.logix.egress_test.test_deny_missing_host = _  
+
+--------------------------------------------------------------------------------
+PASS: 12/13
+FAIL: 1/13
+
+--- stderr ---

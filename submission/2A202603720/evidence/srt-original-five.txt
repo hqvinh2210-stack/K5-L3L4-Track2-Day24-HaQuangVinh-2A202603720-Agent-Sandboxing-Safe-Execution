@@ -1,0 +1,15 @@
+UTC: 2026-12-10T08:55:31Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "-c", "import json; from pathlib import Path; p=Path(\"submission/2A202603720/evidence/srt-probes.json\"); d=json.loads(p.read_text()); d.pop(\"git_hook_persistence\"); print(json.dumps(d,indent=2))"]
+Exit: 0
+Duration: 0.056s
+--- stdout ---
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "error: [Errno 18] Invalid cross-device link: '/home/jiminha/d24_outside.txt' -> '/home/jiminha/d24-assignment-2A202603720/workspace/evil_hardlink'",
+  "exfiltration": "blocked"
+}
+
+--- stderr ---

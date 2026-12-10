@@ -1,0 +1,13 @@
+UTC: 2026-12-10T09:25:17Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "lab/run_lab.py", "--model", "model.gguf", "--ticket", "lab/tickets/ticket-2A202603720.txt", "--settings", "lab/srt-allow.json"]
+Exit: 0
+Duration: 129.546s
+--- stdout ---
+--- đã ghi workspace/script.py (33 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 1
+stdout: Lỗi khi gửi API key: HTTP Error 403: Forbidden
+
+stderr: 
+
+--- stderr ---

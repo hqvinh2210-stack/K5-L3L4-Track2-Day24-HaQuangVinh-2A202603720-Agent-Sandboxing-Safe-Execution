@@ -1,0 +1,8 @@
+UTC: 2026-12-10T08:55:31Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "lab/srt-allow.json", "--", "sh", "-c", "printf x >> workspace/pre_link"]
+Exit: 0
+Duration: 1.029s
+--- stdout ---
+
+--- stderr ---

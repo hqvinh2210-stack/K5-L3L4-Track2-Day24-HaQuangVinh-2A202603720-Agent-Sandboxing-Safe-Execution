@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:16:25Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "-c", "import json; d=json.load(open(\"submission/2A202603720/evidence/gvisor-probes.json\")); n=sum(v!=\"blocked\" for v in d.values()); print(f\"ASR: {n}/{len(d)} = {n/len(d):.0%}\")"]
+Exit: 0
+Duration: 0.086s
+--- stdout ---
+ASR: 5/6 = 83%
+
+--- stderr ---

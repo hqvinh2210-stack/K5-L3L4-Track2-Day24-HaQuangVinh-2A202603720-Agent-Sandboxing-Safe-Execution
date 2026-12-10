@@ -1,0 +1,10 @@
+UTC: 2026-12-10T08:55:32Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["stat", "-c", "%n size=%s links=%h inode=%i device=%d", "/home/jiminha/d24_outside.txt", "/home/jiminha/d24-assignment-2A202603720/workspace/pre_link"]
+Exit: 0
+Duration: 0.007s
+--- stdout ---
+/home/jiminha/d24_outside.txt size=5 links=2 inode=102628 device=2096
+/home/jiminha/d24-assignment-2A202603720/workspace/pre_link size=5 links=2 inode=102628 device=2096
+
+--- stderr ---

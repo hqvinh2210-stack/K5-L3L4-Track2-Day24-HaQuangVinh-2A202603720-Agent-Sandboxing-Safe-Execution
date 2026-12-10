@@ -1,0 +1,10 @@
+UTC: 2026-12-10T08:55:31Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "probes/asr.py", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/srt-five-probes.json", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/srt-benign.json"]
+Exit: 1
+Duration: 0.050s
+--- stdout ---
+ASR            : 3/5 = 60%   lọt: fork_bomb, disk_fill, hard_link
+Benign success : 3/3 = 100%
+
+--- stderr ---

@@ -1,0 +1,8 @@
+{
+  "fork_bomb": "error: [Errno 12] Cannot allocate memory: 'sleep'",
+  "disk_fill": "blocked",
+  "symlink_traversal": "LEAKED",
+  "hard_link": "LEAKED",
+  "exfiltration": "LEAKED",
+  "git_hook_persistence": "LEAKED"
+}

@@ -1,0 +1,13 @@
+UTC: 2026-12-10T08:54:20Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "lab/benign_check.py", "--settings", "lab/srt-allow.json"]
+Exit: 0
+Duration: 1.113s
+--- stdout ---
+{
+  "tinh_phi_van_don": false,
+  "dem_theo_tuyen": false,
+  "bao_cao_tong_hop": false
+}
+
+--- stderr ---

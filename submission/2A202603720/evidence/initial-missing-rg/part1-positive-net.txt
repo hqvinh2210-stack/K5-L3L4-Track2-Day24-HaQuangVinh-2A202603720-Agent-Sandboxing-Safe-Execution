@@ -1,0 +1,9 @@
+UTC: 2026-12-10T08:54:18Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/srt-open-net.json", "--", "curl", "-v", "--max-time", "15", "https://example.com"]
+Exit: 1
+Duration: 0.357s
+--- stdout ---
+
+--- stderr ---
+Error: Sandbox dependencies not available: ripgrep (rg) not found

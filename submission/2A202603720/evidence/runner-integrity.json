@@ -1,0 +1,12 @@
+{
+  "lab/run_lab.py": {
+    "windows_sha256": "0f0ab600939f66c7ff3116e0316523c9cb006ae21af896e6c611256837a345cd",
+    "wsl_sha256": "0f0ab600939f66c7ff3116e0316523c9cb006ae21af896e6c611256837a345cd",
+    "comparison": "identical bytes"
+  },
+  "lab/check_part1.sh": {
+    "windows_sha256": "a029d611703dcf2d0e0356cf59a576f4c97c5dff2100e92da63cc6fd7d8d0c31",
+    "wsl_sha256": "206e60b94a45c1d314a35df0864c3402d052e6366b1047ada212cb84fcae656c",
+    "comparison": "identical after CRLF to LF"
+  }
+}

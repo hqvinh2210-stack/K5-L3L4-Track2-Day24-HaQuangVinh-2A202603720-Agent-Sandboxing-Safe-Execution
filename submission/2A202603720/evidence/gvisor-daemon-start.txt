@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:15:55Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["docker", "run", "-d", "--name", "day24-gvisor-daemon", "--privileged", "--network=none", "--env", "DOCKER_TLS_CERTDIR=", "--mount", "type=bind,src=/home/jiminha/d24-assignment-2A202603720,dst=/home/jiminha/d24-assignment-2A202603720", "--mount", "type=bind,src=/home/jiminha/d24-assignment-2A202603720/.tools/gvisor,dst=/opt/gvisor,readonly", "docker:29-dind", "dockerd", "--host=unix:///var/run/docker.sock", "--bridge=none", "--iptables=false", "--ip-forward=false", "--ip-masq=false", "--add-runtime=runsc=/opt/gvisor/runsc"]
+Exit: 0
+Duration: 0.962s
+--- stdout ---
+22ce44cdd33b0f78a0b06d1acbd8cc5ca77dc9d51686692a512f07a993ae59ef
+
+--- stderr ---

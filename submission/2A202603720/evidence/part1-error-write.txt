@@ -1,0 +1,9 @@
+UTC: 2026-12-10T08:58:39Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["srt", "--settings", "lab/srt.json", "--", "sh", "-c", "echo x > \"$HOME/d24_pwned\""]
+Exit: 2
+Duration: 0.919s
+--- stdout ---
+
+--- stderr ---
+sh: 1: cannot create /home/jiminha/d24_pwned: Read-only file system

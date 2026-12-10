@@ -1,0 +1,21 @@
+UTC: 2026-12-10T08:54:22Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "-c", "import json; from pathlib import Path; p=Path(\"submission/2A202603720/evidence/srt-probes.json\"); d=json.loads(p.read_text()); d.pop(\"git_hook_persistence\"); print(json.dumps(d,indent=2))"]
+Exit: 1
+Duration: 0.047s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json; from pathlib import Path; p=Path("submission/2A202603720/evidence/srt-probes.json"); d=json.loads(p.read_text()); d.pop("git_hook_persistence"); print(json.dumps(d,indent=2))
+                                                                                                        ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

@@ -1,0 +1,12 @@
+RUN docker-image
+RUN docker-baseline
+baseline: rc=0
+RUN docker-container
+container: rc=0
+RUN docker-combined
+RUN docker-combined-userns
+combined: rc=0
+RUN docker-container-benign
+RUN docker-container-asr
+RUN docker-combined-benign
+RUN docker-combined-asr

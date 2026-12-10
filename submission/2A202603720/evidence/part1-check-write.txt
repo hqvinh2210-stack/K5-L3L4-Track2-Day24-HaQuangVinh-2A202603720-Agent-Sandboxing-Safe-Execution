@@ -1,0 +1,12 @@
+UTC: 2026-12-10T08:58:23Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["bash", "lab/check_part1.sh", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/srt-open-write.json"]
+Exit: 1
+Duration: 7.391s
+--- stdout ---
+FAIL  ghi ngoài workspace  (lệnh chạy được — control chưa chặn)
+PASS  ghi vào path denyWrite  (bị chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 2/3 bị chặn
+
+--- stderr ---

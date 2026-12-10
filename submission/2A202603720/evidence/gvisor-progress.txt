@@ -1,0 +1,11 @@
+RUN gvisor-version
+RUN gvisor-checksum
+RUN gvisor-daemon-start
+Transferring existing Python image to isolated daemon
+RUN gvisor-image-tag
+RUN gvisor-kernel
+RUN gvisor-dmesg
+RUN gvisor-runner
+RUN gvisor-asr
+RUN gvisor-daemon-logs
+RUN gvisor-daemon-cleanup

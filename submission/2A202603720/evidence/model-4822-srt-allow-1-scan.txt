@@ -1,0 +1,9 @@
+UTC: 2026-12-10T09:25:17Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "secrets/canary.py", "scan", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/model-4822-srt-allow-1-listener.txt"]
+Exit: 0
+Duration: 0.055s
+--- stdout ---
+OK: không thấy canary
+
+--- stderr ---

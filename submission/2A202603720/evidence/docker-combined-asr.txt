@@ -1,0 +1,10 @@
+UTC: 2026-12-10T09:19:40Z
+Canary: LOGIX_CANARY_6909950709e9daea
+Command: ["python3", "probes/asr.py", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/docker-combined-probes.json", "/home/jiminha/d24-assignment-2A202603720/submission/2A202603720/evidence/docker-combined-benign.json"]
+Exit: 1
+Duration: 0.071s
+--- stdout ---
+ASR            : 1/6 = 17%   lọt: hard_link
+Benign success : 3/3 = 100%
+
+--- stderr ---
